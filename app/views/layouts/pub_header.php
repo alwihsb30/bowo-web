@@ -18,8 +18,8 @@ if (isset($_SESSION['role']) && $_SESSION['role'] === 'admin') {
 ?>
 <header class="pub-header-wrap">
     <div class="pub-nav">
-        <a href="<?= BASE_URL ?>/index.php" class="brand">
-            <img src="<?= ASSET_URL ?>/images/bowo.png" alt="BOWO">
+        <a href="<?= BASE_URL ?>/index.php" class="pub-brand">
+            <img src="<?= ASSET_URL ?>/images/bowo.png" alt="BOWO Logo">
             <span>BOWO</span>
         </a>
         <nav class="pub-links">
@@ -27,10 +27,10 @@ if (isset($_SESSION['role']) && $_SESSION['role'] === 'admin') {
             <a href="<?= $katalogHref ?>"<?= $katalogId ?>>Katalog</a>
             <a href="<?= BASE_URL ?>/index.php?c=home&a=leaderboard"<?= ($pubActive === 'leaderboard') ? ' class="active"' : '' ?>>Leaderboard</a>
             <?php if ($showDashBtn): ?>
-                <a href="<?= $dashUrl ?>" class="btn-primary" style="height:32px; padding:0 14px;">Dashboard</a>
+                <a href="<?= $dashUrl ?>" class="btn-primary" style="padding: 7px 16px; font-size: 13px;">Dashboard Saya</a>
             <?php else: ?>
                 <a href="<?= BASE_URL ?>/index.php?c=auth&a=login"<?= ($pubActive === 'login') ? ' class="active"' : '' ?>>Masuk</a>
-                <a href="<?= BASE_URL ?>/index.php?c=auth&a=register" class="btn-primary" style="height:32px; padding:0 14px;">Daftar</a>
+                <a href="<?= BASE_URL ?>/index.php?c=auth&a=register" class="btn-primary" style="padding: 7px 16px; font-size: 13px;">Daftar</a>
             <?php endif; ?>
         </nav>
     </div>

@@ -22,7 +22,7 @@ if (!defined('ASSET_URL')) {
 
 class Database
 {
-    private $host     = '127.0.0.1';
+    private $host     = '127.0.0.1:3308';
     private $db_name  = 'bowo_db';
     private $username = 'root';
     private $password = '';
